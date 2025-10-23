@@ -1,0 +1,14 @@
+Cesta lásky📚|📚https://feeds.redcircle.com/376f9b63-57c5-45f0-a9f3-59a105e72ca7
+Čudnopis📚|📚http://api.stvr.sk/xml/applepodcast_archive.xml?series=11290
+Dejiny📚|📚https://www.omnycontent.com/d/playlist/67682ce6-d1e9-437d-bd7e-b12201270fe1/d683f10c-b9a7-4312-98a2-b1230164d2ce/e66796f2-6b1f-4215-a9eb-b1230164d302/podcast.rss
+História na dlani📚|📚https://hearthis.at/set/70572-8859328/podcast/
+História pre zaneprázdnených📚|📚https://feed.podbean.com/historywebsk/feed.xml
+HiSTORY📚|📚https://api.rtvs.sk/xml/applepodcast_tvarchive.xml?series=15855
+Podcast PDCS📚|📚https://feeds.simplecast.com/GWZiHZhO
+Poslovia nádeje📚|📚https://feeds.redcircle.com/f7a5e212-f67f-45f8-87f6-1bf90c520513
+Príbehy 20. storočia📚|📚https://feeds.captivate.fm/prbehy-20-storocia/
+Slovenské korene📚|📚https://hearthis.at/set/70565-8859328/podcast/
+Spomienky na Socializmus📚|📚https://hearthis.at/set/70427-8859328/podcast/
+Srdcovky s Julom Viršíkom📚|📚https://podcast.expres.sk/feeds/srdcovky-s-julom-virsikom.xml
+Twentyfive s Julom Viršíkom📚|📚https://podcast.expres.sk/feeds/twentyfive-s-julom-virsikom.xml
+V múzeu📚|📚http://api.stvr.sk/xml/applepodcast_archive.xml?series=11353

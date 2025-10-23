@@ -1,0 +1,18 @@
+DORA - Nedeljski pogovori📚|📚http://podcast.tvidea.si/dora-podcast.xml
+Evropska četrt📚|📚https://metinalista.si/category/evropska_cetrt/feed/
+Evropska unija v živo📚|📚https://avdio.ognjisce.si/evropska_unija_v_zivo/rss.xml
+IN MEDIA RES📚|📚https://vezjak.com/feed/podcast/
+Iz naših krajev📚|📚https://avdio.ognjisce.si/iz_nasih_krajev/rss.xml
+KAMPANJA XY │ Radio Eter📚|📚https://feeds.transistor.fm/kampanja-xy
+Komentar spletnega portala casnik.si📚|📚https://avdio.ognjisce.si/komentar_casnik_si/rss.xml
+Komentar spletnega portala Domovina.je📚|📚https://avdio.ognjisce.si/komentar_domovina_je/rss.xml
+Komentar tednika Družina📚|📚https://avdio.ognjisce.si/komentar_druzina/rss.xml
+LD;GD📚|📚https://metinalista.si/category/ldgd/feed/
+Naš pogled📚|📚https://avdio.ognjisce.si/nas_pogled/rss.xml
+Pogovor o📚|📚https://avdio.ognjisce.si/pogovor_o/rss.xml
+Radio ROGLA📚|📚http://feeds.feedburner.com/RadioRogla
+Spoznanje več predsodek manj📚|📚https://avdio.ognjisce.si/spoznanje_vec_predsodek_manj/rss.xml
+Strašno hudi📚|📚https://www.delo.si/podcast/strasno_hudi.xml
+Umetnost možnega📚|📚https://podcast.rtvslo.si/umetnost_moznega.xml
+Vremenska napoved📚|📚https://avdio.ognjisce.si/vremenska_napoved/rss.xml
+Z ljudmi na poti📚|📚https://avdio.ognjisce.si/z_ljudmi_na_poti/rss.xml

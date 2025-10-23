@@ -1,0 +1,6 @@
+酷狗嘿喂GO！📚|📚http://huodong.kugou.com/topic/fmfeed/static/xml/audio/63.xml
+酷狗新歌一周选📚|📚http://huodong.kugou.com/topic/fmfeed/static/xml/audio/1125.xml
+酷狗新歌榜📚|📚http://huodong.kugou.com/topic/fmfeed/static/xml/audio/2650.xml
+酷狗霹雳段子手📚|📚http://huodong.kugou.com/topic/fmfeed/static/xml/audio/1109.xml
+酷电台📚|📚http://rss.lizhi.fm/rss/230164.xml
+酷视工作室📚|📚http://rss.lizhi.fm/rss/130751.xml

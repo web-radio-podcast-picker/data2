@@ -1,0 +1,12 @@
+kAvya-mUla-paThanam काव्यम्📚|📚https://raw.githubusercontent.com/sanskrit-coders/rss-feeds/master/feeds/sa/kAvya-mUlAni.rss
+kAvya-shAstra-nirvachanam काव्य-शास्त्र-निर्वचनम्📚|📚https://raw.githubusercontent.com/sanskrit-coders/rss-feeds/master/feeds/sa/kAvya-shAstra-nirvachanam.rss
+manogatam📚|📚https://raw.githubusercontent.com/sanskrit-coders/rss-feeds/master/feeds/sa/manogatam.rss
+navya-nyAya-pAThaH-ALvArtaH न्याय-शास्त्रम् आळ्वारतः📚|📚https://raw.githubusercontent.com/sanskrit-coders/rss-feeds/master/feeds/sa/navya-nyAya-pAThaH-ALvArtaH.rss
+prArambhika-vyAkaraNa-nirvachanam प्रारम्भिक-संस्कृत-व्याकरण-निर्वचनम्📚|📚https://raw.githubusercontent.com/sanskrit-coders/rss-feeds/master/feeds/sa/vyAkaraNa-nirvachanam.rss
+purANa-mUla-paThanam पुराणानि📚|📚https://raw.githubusercontent.com/sanskrit-coders/rss-feeds/master/feeds/sa/purANa-mUlAni.rss
+rAmAyaNa-mUla-paThanam  रामायणम्📚|📚https://raw.githubusercontent.com/sanskrit-coders/rss-feeds/master/feeds/sa/rAmAyaNa-mUlam.rss
+Sāhityaśāstramūlagranthānusandhānam📚|📚https://anchor.fm/s/32e38d20/podcast/rss
+vedAnta-mUlAni वेदान्तम्📚|📚https://raw.githubusercontent.com/sanskrit-coders/rss-feeds/master/feeds/sa/vedAnta-mUlAni.rss
+vedAnta-nirvachanam वेदान्त-निर्वचनम्📚|📚https://raw.githubusercontent.com/sanskrit-coders/rss-feeds/master/feeds/sa/vedAnta-nirvachanam.rss
+दिग्वन्दनम् digvandanam📚|📚https://anchor.fm/s/c1cae38/podcast/rss
+स्तोत्राणि  stotra📚|📚https://raw.githubusercontent.com/sanskrit-coders/rss-feeds/master/feeds/sa/stotrANi.rss

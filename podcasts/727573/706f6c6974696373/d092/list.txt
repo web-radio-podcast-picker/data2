@@ -1,0 +1,23 @@
+В поле зрения📚|📚https://services.err.ee/podcast/series/v-valjas.xml
+В России: темы и события недели📚|📚http://apis.rfi.fr/products/get_product/rfi_getpodcast_by_nid?token_application=975d23b8-7a07-11e8-9f62-005056a90194&program.entrepriseId=WB154803-RFI-RU-20180323
+В студии – премьер-министр ЭР Юри Ратас📚|📚https://services.err.ee/podcast/series/4peaminister.xml
+Важные птицы - Екатеринбург📚|📚https://www.ural.kp.ru/radio/rss/?program_id=2996252
+Великие противостояния📚|📚https://www.kp.ru/radio/rss/?program_id=5032
+Весь Umputun📚|📚http://feeds.rucast.net/all_umputun
+Весь Крым - Крым.Реалии📚|📚https://ru.krymr.com/podcast/?count=50&zoneId=21344
+Весь мир в ""Аквариуме""📚|📚http://www.kp.ru/radio/rss/?program_id=4915
+Вехи недели📚|📚http://vehi.podfm.ru/rss/rss.xml
+Вечерний кефир📚|📚https://feeds.feedburner.com/vkefire
+Вечерний кефир📚|📚https://services.err.ee/podcast/series/4keefir.xml
+Взгляд Поклонской📚|📚https://www.kp.ru/radio/rss/?program_id=2996421
+Владимир Милов📚|📚http://rss.castbox.fm/everest/309d551e2bf34734840dd98b950acf91.xml
+Вместе и врозь📚|📚https://services.err.ee/podcast/series/4koos.xml
+Возбухалити📚|📚https://anchor.fm/s/1ad57be4/podcast/rss
+Война в Чечне: 20 лет спустя📚|📚https://www.svoboda.org/podcast/?count=50&zoneId=17326
+Вопрос-ответ,семинары, Пякин В.В | КОБ📚|📚https://feeds.feedburner.com/koba-dotu
+Вопросы дня📚|📚http://vestifm.podfm.ru/quastions-of-day/rss/rss.xml
+Время джаза. Архив📚|📚https://www.svoboda.org/podcast/?count=50&zoneId=992
+Время Свободы📚|📚https://www.svoboda.org/podcast/?count=50&zoneId=207
+Все так (звук)  | Эхо Москвы📚|📚https://echo.msk.ru/programs/vsetak/rss-audio.xml
+Всё ясно📚|📚https://cloud.mave.digital/35691
+Выборы в США📚|📚https://www.svoboda.org/podcast/?count=50&zoneId=20053

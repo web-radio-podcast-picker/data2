@@ -1,0 +1,59 @@
+18. vzporednik📚|📚http://podcast.rtvslo.si/18_vzporednik.xml
+Avtomat📚|📚https://anchor.fm/s/1870ff04/podcast/rss
+BIMpogovori📚|📚http://feeds.feedburner.com/bimpogovori
+Botrstvo📚|📚http://podcast.rtvslo.si/botrstvo.xml
+Danes do 13:00📚|📚http://podcast.rtvslo.si/danes_do_trinajstih.xml
+Delo podcast📚|📚https://www.delo.si/podcast/od_srede_do_srede.xml
+Dogodki in odmevi📚|📚http://podcast.rtvslo.si/dogodki_in_odmevi.xml
+DORA - Nedeljski pogovori📚|📚http://podcast.tvidea.si/dora-podcast.xml
+Evropska četrt📚|📚https://metinalista.si/category/evropska_cetrt/feed/
+Evropska unija v živo📚|📚https://avdio.ognjisce.si/evropska_unija_v_zivo/rss.xml
+F1 Fanatiki📚|📚https://feeds.buzzsprout.com/961786.rss
+Idrijske novice studio📚|📚https://anchor.fm/s/36cc3130/podcast/rss
+IN MEDIA RES📚|📚https://vezjak.com/feed/podcast/
+Iz naših krajev📚|📚https://avdio.ognjisce.si/iz_nasih_krajev/rss.xml
+Jobionh📚|📚https://anchor.fm/s/22d35564/podcast/rss
+Jutranja kronika📚|📚http://podcast.rtvslo.si/jutranja_kronika.xml
+Jutranji program📚|📚https://podcast.rtvslo.si/jutranji_program.xml
+KAMPANJA XY │ Radio Eter📚|📚https://feeds.transistor.fm/kampanja-xy
+Komentar spletnega portala casnik.si📚|📚https://avdio.ognjisce.si/komentar_casnik_si/rss.xml
+Komentar spletnega portala Domovina.je📚|📚https://avdio.ognjisce.si/komentar_domovina_je/rss.xml
+Komentar tednika Družina📚|📚https://avdio.ognjisce.si/komentar_druzina/rss.xml
+Kulturna panorama📚|📚http://podcast.rtvslo.si/kulturna_panorama.xml
+LD;GD📚|📚https://metinalista.si/category/ldgd/feed/
+Metin čaj📚|📚https://metinalista.si/feed/podcast/
+Metina lista📚|📚https://metinalista.si/feed/
+Naš pogled📚|📚https://avdio.ognjisce.si/nas_pogled/rss.xml
+Naval na šport📚|📚http://podcast.rtvslo.si/na_val_na_sport.xml
+OverTime📚|📚https://feeds.buzzsprout.com/935701.rss
+Petkova centrifuga📚|📚http://podcast.rtvslo.si/petkova_centrifuga.xml
+Podcast Archive - Računalniške novice📚|📚https://racunalniske-novice.com/podcast/feed/
+Podkasti Archives - Metina lista📚|📚https://metinalista.si/category/podkasti/feed/
+Pogovor o📚|📚https://avdio.ognjisce.si/pogovor_o/rss.xml
+Polcajt📚|📚https://anchor.fm/s/f1d067bc/podcast/rss
+Radijska tribuna📚|📚http://podcast.rtvslo.si/radijska_tribuna.xml
+Radijski dnevnik📚|📚http://podcast.rtvslo.si/radijski_dnevnik.xml
+Radio Mladina📚|📚https://feeds.soundcloud.com/users/soundcloud:users:83502699/sounds.rss
+Radio ROGLA📚|📚http://feeds.feedburner.com/RadioRogla
+Radio-kranj.si📚|📚https://anchor.fm/s/1503c1f8/podcast/rss
+SBS Slovenian - SBS v slovenščini📚|📚https://sbs-ondemand.streamguys1.com/sbs-Slovenian/
+SLOKULT.info📚|📚https://feeds.sounder.fm/4037/rss.xml
+SLOKULT.info📚|📚https://slokult.info/podkast?format=rss
+SLOKULT.info📚|📚https://www.spreaker.com/show/4454700/episodes/feed
+Slovenska oddaja📚|📚https://www.vaticannews.va/sl/podcast/slovenska-oddaja.podcast.xml
+Spoznanje več predsodek manj📚|📚https://avdio.ognjisce.si/spoznanje_vec_predsodek_manj/rss.xml
+Strašno hudi📚|📚https://www.delo.si/podcast/strasno_hudi.xml
+Studio ob 17.00📚|📚http://podcast.rtvslo.si/studio_ob_17h.xml
+Svet kapitala📚|📚https://svetkapitala.delo.si/podcast/svet-kapitala.xml
+Svet kulture📚|📚http://podcast.rtvslo.si/svet_kulture.xml
+Tretji polčas📚|📚https://podcast.rtvslo.si/tretji_polcas.xml
+Turkov Rad-IO📚|📚https://anchor.fm/s/9fda4a4/podcast/rss
+Umetnost možnega📚|📚https://podcast.rtvslo.si/umetnost_moznega.xml
+Ustvarimo boljši svet📚|📚https://feeds.buzzsprout.com/1559426.rss
+Val 202 - SoundCloud📚|📚https://feeds.soundcloud.com/users/soundcloud:users:16934864/sounds.rss
+Vremenska napoved📚|📚https://avdio.ognjisce.si/vremenska_napoved/rss.xml
+Vroči mikrofon📚|📚http://podcast.rtvslo.si/vroci_mikrofon.xml
+Z ljudmi na poti📚|📚https://avdio.ognjisce.si/z_ljudmi_na_poti/rss.xml
+Zapisi iz močvirja📚|📚http://podcast.rtvslo.si/zapisi_iz_mocvirja.xml
+Zgodbe📚|📚http://podcast.rtvslo.si/zgodbe_val202.xml
+Zrcalo dneva📚|📚http://podcast.rtvslo.si/zrcalo_dneva.xml

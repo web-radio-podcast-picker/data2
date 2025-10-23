@@ -1,0 +1,12 @@
+Телефонные ребята📚|📚https://www.kp.ru/radio/rss/?program_id=5028
+Тема дня - Красноярск📚|📚https://www.krsk.kp.ru/radio/rss/?program_id=4962
+Тема Дня - Ставрополь📚|📚https://www.stav.kp.ru/radio/rss/?program_id=4998
+Тема дня в Саратове📚|📚https://www.saratov.kp.ru/radio/rss/?program_id=4955
+Тема дня Екатеринбург📚|📚https://www.ural.kp.ru/radio/rss/?program_id=4840
+Темы дня на Радио КП📚|📚https://mavecloud.s3mts.ru/storage/feeds/36085.xml
+Только бизнес📚|📚http://vestifm.podfm.ru/business/rss/rss.xml
+Точка (звук)  | Эхо Москвы📚|📚https://echo.msk.ru/programs/tochka/rss-audio.xml
+Точка зрения: Дмитрий Дризе📚|📚https://feeds.kommersant.ru/PodCast/theme-2426.xml
+Точка зрения: Максим Юсин📚|📚https://feeds.kommersant.ru/PodCast/theme-1744.xml
+Точка зрения📚|📚http://vestifm.podfm.ru/drugoy_razgovor/rss/rss.xml
+ТРИ ТОЧКИ📚|📚https://mbkmediapodcasts.com/feed/podcast/3t

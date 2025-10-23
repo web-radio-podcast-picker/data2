@@ -1,0 +1,3 @@
+Ola Vi📚|📚https://olavi.podomatic.com/rss2.xml
+Operaguiden📚|📚https://api.sr.se/api/rss/pod/itunes/22344
+Operahuset📚|📚https://api.sr.se/api/rss/pod/itunes/22822
